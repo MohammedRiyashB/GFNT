@@ -1,13 +1,13 @@
 {
-  "name": "gfn-tizenbrew",
-  "appName": "GFN TizenBrew",
-  "version": "0.1.2",
-  "description": "Experimental GeForce NOW launcher and TV remote-friendly diagnostics for Samsung Tizen TVs via TizenBrew.",
+  "name": "gfn-tv-launcher",
+  "appName": "GeForce NOW",
+  "version": "0.2.0",
+  "description": "Standalone full-screen GeForce NOW launcher shell for Samsung Tizen TVs.",
   "packageType": "app",
   "appPath": "app/index.html",
   "keys": [],
   "repository": {
-    "url": "https://github.com/MohammedRiyashB/GFN-Tizenbrew"
+    "url": "https://github.com/MohammedRiyashB/GFNT"
   },
   "license": "MIT"
 }
