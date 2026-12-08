@@ -1,22 +1,11 @@
 {
   "name": "gfn-tizenbrew",
   "appName": "GFN TizenBrew",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Experimental GeForce NOW launcher and capability checker for Samsung Tizen TVs via TizenBrew.",
   "packageType": "app",
   "appPath": "app/index.html",
-  "keys": [
-    "Return",
-    "Enter",
-    "ArrowUp",
-    "ArrowDown",
-    "ArrowLeft",
-    "ArrowRight",
-    "MediaPlayPause",
-    "MediaPlay",
-    "MediaPause",
-    "MediaStop"
-  ],
+  "keys": [],
   "repository": {
     "url": "https://github.com/MohammedRiyashB/GFN-Tizenbrew"
   },
