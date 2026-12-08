@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>GFN TizenBrew</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="mark">G</span><span>GFN <b>TIZENBREW</b></span></div>
+      <span class="tag">EXPERIMENTAL TV APP</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">CLOUD GAMING COMPATIBILITY LAB</p>
+      <h1>GeForce NOW<br><span>on your TV.</span></h1>
+      <p class="intro">A TizenBrew launcher and diagnostics tool. It checks browser capabilities and opens NVIDIA's official service when you choose.</p>
+      <div class="actions">
+        <button id="open-gfn" class="primary" tabindex="0">Open GeForce NOW <span>↗</span></button>
+        <button id="run-check" class="secondary" tabindex="0">Run TV compatibility test</button>
+      </div>
+      <p class="notice">This app does not bypass NVIDIA's supported-device checks or add missing DRM, codecs, or streaming APIs.</p>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><p class="eyebrow">DEVICE DIAGNOSTICS</p><h2>Browser capabilities</h2></div><span id="overall" class="status">NOT TESTED</span></div>
+      <div id="checks" class="checks" aria-live="polite">
+        <div class="empty">Run the compatibility test to inspect this TV's browser APIs.</div>
+      </div>
+    </section>
+    <footer>GFN-TizenBrew · Community experiment · Not affiliated with NVIDIA or Samsung</footer>
+  </main>
+</body>
+</html>
