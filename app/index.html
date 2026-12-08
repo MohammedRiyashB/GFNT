@@ -4,32 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
-  <title>GFN TizenBrew</title>
+  <title>GeForce NOW</title>
   <link rel="stylesheet" href="./style.css">
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <main class="shell">
+  <main class="screen">
     <header class="topbar">
-      <div class="brand"><span class="mark">G</span><span>GFN <b>TIZENBREW</b></span></div>
-      <span class="tag">TV REMOTE READY</span>
+      <div class="brand"><span class="nvidia-mark" aria-hidden="true">N</span><span>GEFORCE <b>NOW</b></span></div>
+      <span class="edition">TV EDITION</span>
     </header>
-    <section class="hero">
-      <p class="eyebrow">CLOUD GAMING COMPATIBILITY LAB</p>
-      <h1>GeForce NOW<br><span>on your TV.</span></h1>
-      <p class="intro">Use your Samsung remote to select and open GeForce NOW. Browser checks run automatically when this app starts.</p>
-      <div class="actions">
-        <button id="open-gfn" class="primary" tabindex="0">Open GeForce NOW <span>↗</span></button>
-        <button id="run-check" class="secondary" tabindex="0">Run TV compatibility test</button>
+
+    <section class="hero" aria-labelledby="headline">
+      <div class="copy">
+        <p class="eyebrow">YOUR GAMES. YOUR WORLD.</p>
+        <h1 id="headline">The game<br><span>is on.</span></h1>
+        <p class="subtitle">A dedicated big-screen gaming launcher.</p>
+        <button id="play" class="play-button" type="button" autofocus>
+          <span class="play-icon" aria-hidden="true">▶</span>
+          <span>PLAY NOW</span>
+        </button>
+        <p class="remote-help">Use your TV remote arrows and OK button, or connect a mouse.</p>
       </div>
-      <p class="remote-hint">REMOTE: press ▲ / ▼ or ◀ / ▶ to move. Press ENTER / OK to select. A USB or Bluetooth mouse can also be connected to the TV.</p>
-      <p class="notice">This app cannot create or control the TV's system mouse pointer, bypass NVIDIA's supported-device checks, or add missing DRM, codecs, or streaming support.</p>
+      <div class="visual" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="device"><div class="device-screen"><span>GFN</span><i></i></div><div class="device-base"></div></div>
+      </div>
     </section>
-    <section class="panel">
-      <div class="panel-head"><div><p class="eyebrow">DEVICE DIAGNOSTICS</p><h2>Browser capabilities</h2></div><span id="overall" class="status">CHECKING…</span></div>
-      <div id="checks" class="checks" aria-live="polite"></div>
-    </section>
-    <footer>GFN-TizenBrew · Community experiment · Not affiliated with NVIDIA or Samsung</footer>
+
+    <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+    <footer><span>GEFORCE NOW</span><span>COMMUNITY TV LAUNCHER</span></footer>
   </main>
 </body>
 </html>
